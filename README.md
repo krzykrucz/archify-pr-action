@@ -135,7 +135,7 @@ It does not fail a repaired head map or claim a diff was generated.
 ## Behavior notes
 
 - **Pinned archify.** The action vendors archify at an exact commit (currently
-  v3.0.1). A schema mismatch fails loudly with archify's diagnostics instead of
+  v3.3.5). A schema mismatch fails loudly with archify's diagnostics instead of
   producing a wrong diff. Advisory update checks are disabled for this pinned
   CI dependency.
 - **Runtime.** The action uses Node 24 and current v7 GitHub Actions. Self-hosted
