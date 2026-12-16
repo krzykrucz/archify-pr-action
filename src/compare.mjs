@@ -11,7 +11,7 @@ const NUDGE_PATHS = env('NUDGE_PATHS', 'src/**').split(/\s+/).filter(Boolean);
 const QUALITY = env('QUALITY', 'standard');
 const ARCHIFY_DIR = env('ARCHIFY_DIR', '.archify-vendor');
 const OUTPUT_DIR = env('OUTPUT_DIR', 'archify-out');
-const ARCHIFY_VERSION = 'v3.0.1';
+const ARCHIFY_VERSION = 'v3.3.5';
 
 if (!BASE_SHA) {
   console.error('BASE_SHA is required');

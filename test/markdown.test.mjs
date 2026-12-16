@@ -6,7 +6,7 @@ import { buildComment, shouldPost, MARKER } from '../src/markdown.mjs';
 const receipt = JSON.parse(fs.readFileSync('examples/fixtures/expected-receipt.json', 'utf8'));
 
 const changedResults = {
-  archifyVersion: 'v3.0.1',
+  archifyVersion: 'v3.3.5',
   baseSha: 'a'.repeat(40),
   headSha: 'b'.repeat(40),
   nudge: false,
@@ -27,7 +27,7 @@ const changedResults = {
 };
 
 const quietResults = {
-  archifyVersion: 'v3.0.1',
+  archifyVersion: 'v3.3.5',
   nudge: false,
   changedCodePaths: [],
   maps: [{ path: 'docs/architecture/app.architecture.json', status: 'unchanged', summary: null, changes: null, deltaHtml: null, diagnostics: [] }],
@@ -57,7 +57,7 @@ test('changed map: marker, path, counts headline, change table, artifact link', 
   assert.match(body, /Presentation: changed/);
   assert.match(body, /\| kind \| element \| change \|/);
   assert.match(body, /workflow artifacts\]\(https:\/\/example\.test\/run\/1\)/);
-  assert.match(body, /archify v3\.0\.1/i);
+  assert.match(body, /archify v3\.3\.5/i);
   assert.match(body, /authored snapshots/i);
   assert.ok(body.includes(changedResults.baseSha));
   assert.ok(body.includes(changedResults.headSha));
@@ -188,7 +188,7 @@ test('base validation failure exposes new-renderer diagnostics without declaring
     message: 'meta.output must be a portable POSIX-relative path',
   }];
   const body = buildComment(results, 'https://example.test/run/1');
-  assert.match(body, /v3\.0\.1/);
+  assert.match(body, /v3\.3\.5/);
   assert.match(body, /head (?:version|snapshot) validates/i);
   assert.match(body, /output\/meta-path-syntax/);
   assert.match(body, /meta\.output must be a portable POSIX-relative path/);

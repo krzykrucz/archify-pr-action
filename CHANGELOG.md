@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- Upgrade the pinned Archify renderer from v3.0.1 to v3.3.5. Existing v3.0.1
+  maps validate unchanged and the fixture's semantic delta is identical; only
+  the generated HTML viewer bytes change (refreshed in the expected receipt).
+
 ## 0.3.2 - 2026-10-31
 
 - Detect fork PRs by comparing head/base repository identity, so same-repository PRs in forked repositories keep their writable comment path.

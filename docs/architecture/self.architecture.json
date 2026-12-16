@@ -52,7 +52,7 @@
       "id": "archify-cli",
       "type": "backend",
       "label": "archify CLI",
-      "sublabel": "pinned v3.0.1",
+      "sublabel": "pinned v3.3.5",
       "pos": [
         640,
         250

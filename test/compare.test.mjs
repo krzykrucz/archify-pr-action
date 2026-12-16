@@ -56,7 +56,7 @@ test('map changed: preserve receipt evidence and actual compared Git commits', (
   assert.equal(status, 0);
   assert.equal(results.maps.length, 1);
   assert.equal(results.maps[0].status, 'changed');
-  assert.equal(results.archifyVersion, 'v3.0.1');
+  assert.equal(results.archifyVersion, 'v3.3.5');
   assert.equal(results.baseSha, baseSha);
   assert.equal(results.headSha, headSha);
   assert.ok(results.maps[0].summary.components);
@@ -238,7 +238,7 @@ test('migration: head repairs missing meta.output while old base diagnostics sta
   assert.ok(results.maps[0].diagnostics.some((diagnostic) => diagnostic.code === 'schema/required'
     && diagnostic.evidence?.missingProperty === 'output'));
   const comment = buildComment(results, 'https://example.test/run/1');
-  assert.match(comment, /v3\.0\.1/);
+  assert.match(comment, /v3\.3\.5/);
   assert.match(comment, /schema\/required/);
   assert.match(comment, /required property 'output'/);
   assert.match(comment, /head (?:version|snapshot) validates/i);
